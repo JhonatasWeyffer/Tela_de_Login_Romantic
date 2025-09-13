@@ -1,0 +1,51 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Farsan", cursive;
+    font-size: 36px;
+
+}
+
+body{
+       margin: 0; /* remove margens padrão */
+            height: 100vh; /* ocupa a altura total da tela */
+            background-image: url('img/img01.jpg');
+            background-size: cover; /* cobre toda a tela */
+            background-position: center -50px; /* centraliza a imagem */
+            background-repeat: no-repeat; /* não repete a imagem */
+           
+        
+}
+
+section {
+    display: flex;
+    flex-direction: column; /* Coloca um embaixo do outro */
+    align-items: center;    /* Centraliza horizontalmente */
+    justify-content: center;/* Centraliza verticalmente se tiver altura */
+    text-align: center;     /* Centraliza o texto */
+    min-height: 100vh;      /* Ocupa a tela toda */
+    gap: 15px;              /* Espaço entre os elementos */
+    
+}
+
+/* container para corações */
+.hearts {
+  pointer-events:none; /* não atrapalha cliques */
+  position:fixed;left:0;top:0;right:0;bottom:0;z-index:5;overflow:hidden
+}
+.heart{
+  position:absolute;bottom:-10vh;display:inline-block;
+  font-size:28px;opacity:0;transform-origin:center center;
+  will-change:transform,opacity;
+  filter: drop-shadow(0 6px 6px rgba(0,0,0,0.25));
+}
+/* animação de subida */
+@keyframes rise {
+  0%{transform: translateY(0) scale(0.9) rotate(0deg); opacity:0}
+  8%{opacity:1}
+  50%{opacity:1}
+  100%{transform: translateY(-120vh) scale(1.05) rotate(360deg); opacity:0}
+}
