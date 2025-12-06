@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const data = await response.json();
       if (response.ok) {
         showMsg(data.message, "success");
-        setTimeout(() => location.href = "outrapg/pagina2.html", 1500);
+        setTimeout(() => location.href = "outrapg/index.html", 1500);
       } else {
         showMsg(data.error || "Erro ao fazer login", "error");
       }

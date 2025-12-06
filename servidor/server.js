@@ -9,10 +9,10 @@ app.use(bodyParser.json());
 
 // Conexão com o banco
 const db = mysql.createConnection({
-  host: "localhost",
+  host: "localhost", // Meu host
   user: "root",     // Meu usuario
-  password: "admin123",     // Minha senha
-  database: "database_teste"  // Bnaco de dados
+  password: "",    // Minha senha
+  database: ""    // Bnaco de dados
 });
 
 db.connect(err => {
