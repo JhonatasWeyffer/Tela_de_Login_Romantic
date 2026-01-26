@@ -9,10 +9,10 @@ app.use(bodyParser.json());
 
 // Conexão com o banco
 const db = mysql.createConnection({
-  host: "localhost", // Meu host
-  user: "root",     // Meu usuario
-  password: "",    // Minha senha
-  database: ""    // Bnaco de dados
+  host: "localhost", // Seu host
+  user: "root",     // Seu usuario
+  password: "",    // Sua senha
+  database: ""    // Banco de dados
 });
 
 db.connect(err => {
@@ -51,7 +51,7 @@ app.post("/login", (req, res) => {
 
     const user = results[0];
 
-    // compara direto com a senha salva
+    //  Compara direto com a senha salva
     if (senha !== user.senha) return res.status(401).json({ error: "Senha incorreta" });
 
     res.json({ message: "Login realizado com sucesso!" });
