@@ -13,36 +13,43 @@ No arquivo `login.html`, **descomente** o script responsável pela autenticaçã
 # Esse arquivo será responsável por enviar os dados ao backend.
 ```
 
-##2️⃣ Remover o redirecionamento automático do formulário
+## 2 - Remover o redirecionamento automático do formulário
 Troque o formulário atual:
-
+```bash
 <form action="dashboard.html">
+```
 Por:
-
+```bash
 <form id="loginForm">
-Isso impede que o HTML redirecione sem validação.
+# Isso impede que o HTML redirecione sem validação.
+```
 
-3️⃣ Garantir id e name nos campos
+## 3 - Garantir id e name nos campos
 Os inputs precisam ter name para serem enviados ao backend:
-
+```bash
 <input type="text" id="user" name="user" required>
 <input type="password" id="pass" name="password" required>
-4️⃣ Interceptar o submit no login.js
-No arquivo js/login.js, capture o envio do formulário:
+```
 
+## 4 - Interceptar o submit no login.js
+No arquivo js/login.js, capture o envio do formulário:
+```bash
 const form = document.getElementById("loginForm");
 
 form.addEventListener("submit", (e) => {
     e.preventDefault();
     // envio para o backend
 });
-5️⃣ Enviar os dados para o backend
-Exemplo usando fetch():
+```
 
+## 5 - Enviar os dados para o backend
+Exemplo usando fetch():
+```bash
 fetch("/login", {
     method: "POST",
     body: new FormData(form)
 });
+```
 O backend deve:
 
 Receber user e password
@@ -51,13 +58,14 @@ Validar no banco de dados
 
 Retornar sucesso ou erro
 
-6️⃣ Redirecionar apenas após validação
+## 6 - Redirecionar apenas após validação
 Somente após o backend retornar sucesso:
-
+```bash
 window.location.href = "dashboard.html";
-Em caso de erro, exibir mensagem no HTML.
+# Em caso de erro, exibir mensagem no HTML.
+```
 
-7️⃣ Remover modo demonstração
+## 7 - Remover modo demonstração
 Confirme que:
 
 ❌ Não existe mais action="dashboard.html"
