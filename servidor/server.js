@@ -51,7 +51,7 @@ app.post("/login", (req, res) => {
 
     const user = results[0];
 
-    //  Compara direto com a senha salva
+    // Compara direto com a senha salva
     if (senha !== user.senha) return res.status(401).json({ error: "Senha incorreta" });
 
     res.json({ message: "Login realizado com sucesso!" });
@@ -74,5 +74,5 @@ app.post("/forgot", (req, res) => {
 
 // Iniciar servidor
 app.listen(3000, () => {
-  console.log(`Servidor rodando na porta 3000`);
+  console.log(`Servidor rodando`);
 });

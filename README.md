@@ -4,15 +4,16 @@ Este documento descreve **passo a passo** como sair do **modo demonstração (HT
 
 ---
 
-## 1️⃣ Reativar o JavaScript de login
+## 1 - Reativar o JavaScript de login
 
 No arquivo `login.html`, **descomente** o script responsável pela autenticação:
 
-```html
+```bash
 <script src="js/login.js" defer></script>
-Esse arquivo será responsável por enviar os dados ao backend.
+# Esse arquivo será responsável por enviar os dados ao backend.
+```
 
-2️⃣ Remover o redirecionamento automático do formulário
+##2️⃣ Remover o redirecionamento automático do formulário
 Troque o formulário atual:
 
 <form action="dashboard.html">
@@ -74,12 +75,3 @@ Banco de dados
 
 Controle de acesso correto
 
-
----
-
-Se quiser, eu posso:
-- adaptar esse README pro **backend que você usa**
-- criar uma versão **ultra curta** (checklist)
-- revisar seu `login.js` pra ver se já está pronto
-
-Só falar 👌
